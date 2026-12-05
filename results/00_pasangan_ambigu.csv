@@ -1,0 +1,11 @@
+y_x,Benign,Exploits,Fuzzers,Generic,Reconnaissance,DoS,Backdoor,Shellcode,Analysis,Worms
+Benign,0,0,0,0,0,0,0,0,0,0
+Exploits,0,0,470,254,150,61,72,7,0,1
+Fuzzers,0,470,0,190,250,75,101,5,0,1
+Generic,0,254,190,0,51,27,42,6,0,1
+Reconnaissance,0,150,250,51,0,29,36,10,0,0
+DoS,0,61,75,27,29,0,23,3,0,0
+Backdoor,0,72,101,42,36,23,0,6,0,1
+Shellcode,0,7,5,6,10,3,6,0,0,0
+Analysis,0,0,0,0,0,0,0,0,0,0
+Worms,0,1,1,1,0,0,1,0,0,0

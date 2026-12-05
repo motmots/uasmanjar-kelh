@@ -1,0 +1,9 @@
+python-docx>=1.1
+docx2pdf>=0.1.8
+pymupdf>=1.24
+matplotlib>=3.9
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+pyarrow>=16
+Pillow>=10

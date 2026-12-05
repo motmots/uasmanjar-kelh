@@ -33,6 +33,7 @@ File CSV mentah (551 MB) tidak disertakan karena ukurannya besar. Untuk menjalan
 
 | Notebook | Isi |
 |---|---|
+| Tahap 0 | EDA: kualitas data, duplikat dan label ambigu, sebaran fitur, profil per kelas, TTL, protokol, IP dan waktu, korelasi, fitur IAT, pemisahan kelas (t-SNE, tetangga terdekat) |
 | Tahap 1-3 | Kenali data, bersihkan dan bagi data (latih/validasi/uji), latih 10 metode dengan pengaturan bawaan |
 | Tahap 3b | Metode graph-based: GCN pada graf kNN |
 | Tahap 4-5 | Pilih 3 model terbaik, analisis hyperparameter dengan 5-fold CV, tuning GridSearch dan TPE |

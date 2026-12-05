@@ -1,0 +1,1680 @@
+{
+ "10.1109/access.2026.3688204": {
+  "sumber": "crossref",
+  "judul": "Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection",
+  "tahun": 2026,
+  "venue": "IEEE Access",
+  "vol": "14",
+  "no": null,
+  "hal": "66899-66913",
+  "penulis": [
+   [
+    "Majed",
+    "Luay"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Niloufar",
+    "Noorbin"
+   ],
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Gayan",
+    "Kulatilleke"
+   ],
+   [
+    "Nour",
+    "Moustafa"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 15,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.48550/arXiv.2503.04404": {
+  "sumber": "datacite",
+  "judul": "Temporal Analysis of NetFlow Datasets for Network Intrusion Detection Systems",
+  "tahun": 2025,
+  "venue": "arXiv preprint",
+  "vol": null,
+  "no": null,
+  "hal": null,
+  "penulis": [
+   [
+    "Majed",
+    "Luay"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Seyedehfaezeh",
+    "Hosseininoorbin"
+   ],
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Nour",
+    "Moustafa"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "preprint",
+  "sitasi": null,
+  "penerbit": "arXiv"
+ },
+ "10.1016/j.bdr.2022.100359": {
+  "sumber": "crossref",
+  "judul": "Evaluating Standard Feature Sets Towards Increased Generalisability and Explainability of ML-Based Network Intrusion Detection",
+  "tahun": 2022,
+  "venue": "Big Data Research",
+  "vol": "30",
+  "no": null,
+  "hal": "100359",
+  "penulis": [
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 139,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.dcan.2022.08.012": {
+  "sumber": "crossref",
+  "judul": "Feature extraction for machine learning-based intrusion detection in IoT networks",
+  "tahun": 2024,
+  "venue": "Digital Communications and Networks",
+  "vol": "10",
+  "no": "1",
+  "hal": "205-216",
+  "penulis": [
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Nour",
+    "Moustafa"
+   ],
+   [
+    "Marcus",
+    "Gallagher"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 177,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.iot.2023.100819": {
+  "sumber": "crossref",
+  "judul": "Intrusion detection system for large-scale IoT NetFlow networks using machine learning with modified Arithmetic Optimization Algorithm",
+  "tahun": 2023,
+  "venue": "Internet of Things",
+  "vol": "22",
+  "no": null,
+  "hal": "100819",
+  "penulis": [
+   [
+    "Salam",
+    "Fraihat"
+   ],
+   [
+    "Sharif",
+    "Makhadmeh"
+   ],
+   [
+    "Mohammed",
+    "Awad"
+   ],
+   [
+    "Mohammed Azmi",
+    "Al-Betar"
+   ],
+   [
+    "Anessa",
+    "Al-Redhaei"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 97,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.jii.2023.100466": {
+  "sumber": "crossref",
+  "judul": "Anomaly detection in NetFlow network traffic using supervised machine learning algorithms",
+  "tahun": 2023,
+  "venue": "Journal of Industrial Information Integration",
+  "vol": "33",
+  "no": null,
+  "hal": "100466",
+  "penulis": [
+   [
+    "Igor",
+    "Fosić"
+   ],
+   [
+    "Drago",
+    "Žagar"
+   ],
+   [
+    "Krešimir",
+    "Grgić"
+   ],
+   [
+    "Višnja",
+    "Križanović"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 44,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1007/s10207-023-00676-0": {
+  "sumber": "crossref",
+  "judul": "From zero-shot machine learning to zero-day attack detection",
+  "tahun": 2023,
+  "venue": "International Journal of Information Security",
+  "vol": "22",
+  "no": "4",
+  "hal": "947-959",
+  "penulis": [
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marcus",
+    "Gallagher"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 116,
+  "penerbit": "Springer Science and Business Media LLC"
+ },
+ "10.1145/3643456": {
+  "sumber": "crossref",
+  "judul": "Pitfalls in Machine Learning for Computer Security",
+  "tahun": 2024,
+  "venue": "Communications of the ACM",
+  "vol": "67",
+  "no": "11",
+  "hal": "104-112",
+  "penulis": [
+   [
+    "Daniel",
+    "Arp"
+   ],
+   [
+    "Erwin",
+    "Quiring"
+   ],
+   [
+    "Feargus",
+    "Pendlebury"
+   ],
+   [
+    "Alexander",
+    "Warnecke"
+   ],
+   [
+    "Fabio",
+    "Pierazzi"
+   ],
+   [
+    "Christian",
+    "Wressnegger"
+   ],
+   [
+    "Lorenzo",
+    "Cavallaro"
+   ],
+   [
+    "Konrad",
+    "Rieck"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 16,
+  "penerbit": "Association for Computing Machinery (ACM)"
+ },
+ "10.1109/eurosp57164.2023.00042": {
+  "sumber": "crossref",
+  "judul": "SoK: Pragmatic Assessment of Machine Learning for Network Intrusion Detection",
+  "tahun": 2023,
+  "venue": "2023 IEEE 8th European Symposium on Security and Privacy (EuroS&P)",
+  "vol": null,
+  "no": null,
+  "hal": "592-614",
+  "penulis": [
+   [
+    "Giovanni",
+    "Apruzzese"
+   ],
+   [
+    "Pavel",
+    "Laskov"
+   ],
+   [
+    "Johannes",
+    "Schneider"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 60,
+  "penerbit": "IEEE"
+ },
+ "10.1145/3545574": {
+  "sumber": "crossref",
+  "judul": "The Role of Machine Learning in Cybersecurity",
+  "tahun": 2023,
+  "venue": "Digital Threats: Research and Practice",
+  "vol": "4",
+  "no": "1",
+  "hal": "1-38",
+  "penulis": [
+   [
+    "Giovanni",
+    "Apruzzese"
+   ],
+   [
+    "Pavel",
+    "Laskov"
+   ],
+   [
+    "Edgardo",
+    "Montes de Oca"
+   ],
+   [
+    "Wissam",
+    "Mallouli"
+   ],
+   [
+    "Luis",
+    "Brdalo Rapa"
+   ],
+   [
+    "Athanasios Vasileios",
+    "Grammatopoulos"
+   ],
+   [
+    "Fabio",
+    "Di Franco"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 274,
+  "penerbit": "Association for Computing Machinery (ACM)"
+ },
+ "10.1016/j.patter.2023.100804": {
+  "sumber": "crossref",
+  "judul": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "tahun": 2023,
+  "venue": "Patterns",
+  "vol": "4",
+  "no": "9",
+  "hal": "100804",
+  "penulis": [
+   [
+    "Sayash",
+    "Kapoor"
+   ],
+   [
+    "Arvind",
+    "Narayanan"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 2090,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1109/eurosp60621.2024.00042": {
+  "sumber": "crossref",
+  "judul": "Bad Design Smells in Benchmark NIDS Datasets",
+  "tahun": 2024,
+  "venue": "2024 IEEE 9th European Symposium on Security and Privacy (EuroS&amp;P)",
+  "vol": null,
+  "no": null,
+  "hal": "658-675",
+  "penulis": [
+   [
+    "Robert",
+    "Flood"
+   ],
+   [
+    "Gints",
+    "Engelen"
+   ],
+   [
+    "David",
+    "Aspinall"
+   ],
+   [
+    "Lieven",
+    "Desmet"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 37,
+  "penerbit": "IEEE"
+ },
+ "10.1007/978-3-031-31108-6_2": {
+  "sumber": "crossref",
+  "judul": "Errors in the CICIDS2017 Dataset and the Significant Differences in Detection Performances It Makes",
+  "tahun": 2023,
+  "venue": "Lecture Notes in Computer Science",
+  "vol": null,
+  "no": null,
+  "hal": "18-33",
+  "penulis": [
+   [
+    "Maxime",
+    "Lanvin"
+   ],
+   [
+    "Pierre-François",
+    "Gimenez"
+   ],
+   [
+    "Yufei",
+    "Han"
+   ],
+   [
+    "Frédéric",
+    "Majorczyk"
+   ],
+   [
+    "Ludovic",
+    "Mé"
+   ],
+   [
+    "Éric",
+    "Totel"
+   ]
+  ],
+  "tipe": "book-chapter",
+  "sitasi": 66,
+  "penerbit": "Springer Nature Switzerland"
+ },
+ "10.1109/access.2024.3472907": {
+  "sumber": "crossref",
+  "judul": "Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study",
+  "tahun": 2024,
+  "venue": "IEEE Access",
+  "vol": "12",
+  "no": null,
+  "hal": "144489-144508",
+  "penulis": [
+   [
+    "Marco",
+    "Cantone"
+   ],
+   [
+    "Claudio",
+    "Marrocco"
+   ],
+   [
+    "Alessandro",
+    "Bria"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 133,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.1016/j.compeleceng.2023.108692": {
+  "sumber": "crossref",
+  "judul": "Explainable Cross-domain Evaluation of ML-based Network Intrusion Detection Systems",
+  "tahun": 2023,
+  "venue": "Computers and Electrical Engineering",
+  "vol": "108",
+  "no": null,
+  "hal": "108692",
+  "penulis": [
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 60,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.knosys.2023.110626": {
+  "sumber": "crossref",
+  "judul": "DI-NIDS: Domain invariant network intrusion detection system",
+  "tahun": 2023,
+  "venue": "Knowledge-Based Systems",
+  "vol": "273",
+  "no": null,
+  "hal": "110626",
+  "penulis": [
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Mahsa",
+    "Baktashmotlagh"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 86,
+  "penerbit": "Elsevier BV"
+ },
+ "10.3390/app13127328": {
+  "sumber": "crossref",
+  "judul": "Machine Learning Algorithms for Raw and Unbalanced Intrusion Detection Data in a Multi-Class Classification Problem",
+  "tahun": 2023,
+  "venue": "Applied Sciences",
+  "vol": "13",
+  "no": "12",
+  "hal": "7328",
+  "penulis": [
+   [
+    "Mantas",
+    "Bacevicius"
+   ],
+   [
+    "Agne",
+    "Paulauskaite-Taraseviciene"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 37,
+  "penerbit": "MDPI AG"
+ },
+ "10.3390/a17020064": {
+  "sumber": "crossref",
+  "judul": "Enhanced Intrusion Detection Systems Performance with UNSW-NB15 Data Analysis",
+  "tahun": 2024,
+  "venue": "Algorithms",
+  "vol": "17",
+  "no": "2",
+  "hal": "64",
+  "penulis": [
+   [
+    "Shweta",
+    "More"
+   ],
+   [
+    "Moad",
+    "Idrissi"
+   ],
+   [
+    "Haitham",
+    "Mahmoud"
+   ],
+   [
+    "A. Taufiq",
+    "Asyhari"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 114,
+  "penerbit": "MDPI AG"
+ },
+ "10.14569/ijacsa.2025.0160844": {
+  "sumber": "crossref",
+  "judul": "Intrusion Detection Using Machine Learning and Deep Learning",
+  "tahun": 2025,
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "vol": "16",
+  "no": "8",
+  "hal": null,
+  "penulis": [
+   [
+    "Fatima Jobran",
+    "ALzaher"
+   ],
+   [
+    "Asma",
+    "AlJarullah"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 2,
+  "penerbit": "The Science and Information Organization"
+ },
+ "10.3390/electronics12183911": {
+  "sumber": "crossref",
+  "judul": "Machine Learning-Based Intrusion Detection for Rare-Class Network Attacks",
+  "tahun": 2023,
+  "venue": "Electronics",
+  "vol": "12",
+  "no": "18",
+  "hal": "3911",
+  "penulis": [
+   [
+    "Yu",
+    "Yang"
+   ],
+   [
+    "Yuheng",
+    "Gu"
+   ],
+   [
+    "Yu",
+    "Yan"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 26,
+  "penerbit": "MDPI AG"
+ },
+ "10.1007/s11227-023-05073-x": {
+  "sumber": "crossref",
+  "judul": "Addressing the class imbalance problem in network intrusion detection systems using data resampling and deep learning",
+  "tahun": 2023,
+  "venue": "The Journal of Supercomputing",
+  "vol": "79",
+  "no": "10",
+  "hal": "10611-10644",
+  "penulis": [
+   [
+    "Ahmed",
+    "Abdelkhalek"
+   ],
+   [
+    "Maggie",
+    "Mashaly"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 178,
+  "penerbit": "Springer Science and Business Media LLC"
+ },
+ "10.1016/j.cose.2021.102499": {
+  "sumber": "crossref",
+  "judul": "CSE-IDS: Using cost-sensitive deep learning and ensemble algorithms to handle class imbalance in network-based intrusion detection systems",
+  "tahun": 2022,
+  "venue": "Computers & Security",
+  "vol": "112",
+  "no": null,
+  "hal": "102499",
+  "penulis": [
+   [
+    "Neha",
+    "Gupta"
+   ],
+   [
+    "Vinita",
+    "Jindal"
+   ],
+   [
+    "Punam",
+    "Bedi"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 162,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.eswa.2023.120420": {
+  "sumber": "crossref",
+  "judul": "DUEN: Dynamic ensemble handling class imbalance in network intrusion detection",
+  "tahun": 2023,
+  "venue": "Expert Systems with Applications",
+  "vol": "229",
+  "no": null,
+  "hal": "120420",
+  "penulis": [
+   [
+    "Huajuan",
+    "Ren"
+   ],
+   [
+    "Yonghe",
+    "Tang"
+   ],
+   [
+    "Weiyu",
+    "Dong"
+   ],
+   [
+    "Shuai",
+    "Ren"
+   ],
+   [
+    "Liehui",
+    "Jiang"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 44,
+  "penerbit": "Elsevier BV"
+ },
+ "10.3390/electronics14010069": {
+  "sumber": "crossref",
+  "judul": "Addressing Class Imbalance in Intrusion Detection: A Comprehensive Evaluation of Machine Learning Approaches",
+  "tahun": 2024,
+  "venue": "Electronics",
+  "vol": "14",
+  "no": "1",
+  "hal": "69",
+  "penulis": [
+   [
+    "Vaishnavi",
+    "Shanmugam"
+   ],
+   [
+    "Roozbeh",
+    "Razavi-Far"
+   ],
+   [
+    "Ehsan",
+    "Hallaji"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 85,
+  "penerbit": "MDPI AG"
+ },
+ "10.1016/j.inffus.2022.09.026": {
+  "sumber": "crossref",
+  "judul": "Fusion of statistical importance for feature selection in Deep Neural Network-based Intrusion Detection System",
+  "tahun": 2023,
+  "venue": "Information Fusion",
+  "vol": "90",
+  "no": null,
+  "hal": "353-363",
+  "penulis": [
+   [
+    "Ankit",
+    "Thakkar"
+   ],
+   [
+    "Ritika",
+    "Lohiya"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 252,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1109/access.2022.3206425": {
+  "sumber": "crossref",
+  "judul": "CNN-LSTM: Hybrid Deep Neural Network for Network Intrusion Detection System",
+  "tahun": 2022,
+  "venue": "IEEE Access",
+  "vol": "10",
+  "no": null,
+  "hal": "99837-99849",
+  "penulis": [
+   [
+    "Asmaa",
+    "Halbouni"
+   ],
+   [
+    "Teddy Surya",
+    "Gunawan"
+   ],
+   [
+    "Mohamed Hadi",
+    "Habaebi"
+   ],
+   [
+    "Murad",
+    "Halbouni"
+   ],
+   [
+    "Mira",
+    "Kartiwi"
+   ],
+   [
+    "Robiah",
+    "Ahmad"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 440,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.1007/s41870-025-02416-0": {
+  "sumber": "crossref",
+  "judul": "Intelligent network intrusion detection system using optimized deep CNN-LSTM with UNSW-NB15",
+  "tahun": 2025,
+  "venue": "International Journal of Information Technology",
+  "vol": null,
+  "no": null,
+  "hal": null,
+  "penulis": [
+   [
+    "Adel",
+    "Thaljaoui"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 44,
+  "penerbit": "Springer Science and Business Media LLC"
+ },
+ "10.3390/ai7020039": {
+  "sumber": "crossref",
+  "judul": "A Hybrid Intrusion Detection Framework Using Deep Autoencoder and Machine Learning Models",
+  "tahun": 2026,
+  "venue": "AI",
+  "vol": "7",
+  "no": "2",
+  "hal": "39",
+  "penulis": [
+   [
+    "Salam Allawi",
+    "Hussein"
+   ],
+   [
+    "Sándor R.",
+    "Répás"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 23,
+  "penerbit": "MDPI AG"
+ },
+ "10.1109/noms54207.2022.9789878": {
+  "sumber": "crossref",
+  "judul": "E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT",
+  "tahun": 2022,
+  "venue": "NOMS 2022-2022 IEEE/IFIP Network Operations and Management Symposium",
+  "vol": null,
+  "no": null,
+  "hal": "1-9",
+  "penulis": [
+   [
+    "Wai Weng",
+    "Lo"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Marcus",
+    "Gallagher"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 447,
+  "penerbit": "IEEE"
+ },
+ "10.1016/j.knosys.2022.110030": {
+  "sumber": "crossref",
+  "judul": "Anomal-E: A self-supervised network intrusion detection system based on graph neural networks",
+  "tahun": 2022,
+  "venue": "Knowledge-Based Systems",
+  "vol": "258",
+  "no": null,
+  "hal": "110030",
+  "penulis": [
+   [
+    "Evan",
+    "Caville"
+   ],
+   [
+    "Wai Weng",
+    "Lo"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 310,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1145/3543146.3543171": {
+  "sumber": "crossref",
+  "judul": "Unveiling the potential of Graph Neural Networks for robust Intrusion Detection",
+  "tahun": 2022,
+  "venue": "ACM SIGMETRICS Performance Evaluation Review",
+  "vol": "49",
+  "no": "4",
+  "hal": "111-117",
+  "penulis": [
+   [
+    "David",
+    "Pujol-Perich"
+   ],
+   [
+    "Jose",
+    "Suarez-Varela"
+   ],
+   [
+    "Albert",
+    "Cabellos-Aparicio"
+   ],
+   [
+    "Pere",
+    "Barlet-Ros"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 117,
+  "penerbit": "Association for Computing Machinery (ACM)"
+ },
+ "10.1109/access.2023.3275789": {
+  "sumber": "crossref",
+  "judul": "Graph Neural Networks for Intrusion Detection: A Survey",
+  "tahun": 2023,
+  "venue": "IEEE Access",
+  "vol": "11",
+  "no": null,
+  "hal": "49114-49139",
+  "penulis": [
+   [
+    "Tristan",
+    "Bilot"
+   ],
+   [
+    "Nour El",
+    "Madhoun"
+   ],
+   [
+    "Khaldoun Al",
+    "Agha"
+   ],
+   [
+    "Anis",
+    "Zouaoui"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 297,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.1016/j.cose.2024.103821": {
+  "sumber": "crossref",
+  "judul": "A survey on graph neural networks for intrusion detection systems: Methods, trends and challenges",
+  "tahun": 2024,
+  "venue": "Computers & Security",
+  "vol": "141",
+  "no": null,
+  "hal": "103821",
+  "penulis": [
+   [
+    "Meihui",
+    "Zhong"
+   ],
+   [
+    "Mingwei",
+    "Lin"
+   ],
+   [
+    "Chao",
+    "Zhang"
+   ],
+   [
+    "Zeshui",
+    "Xu"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 301,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.cose.2023.103285": {
+  "sumber": "crossref",
+  "judul": "NE-GConv: A lightweight node edge graph convolutional network for intrusion detection",
+  "tahun": 2023,
+  "venue": "Computers & Security",
+  "vol": "130",
+  "no": null,
+  "hal": "103285",
+  "penulis": [
+   [
+    "Tanzeela",
+    "Altaf"
+   ],
+   [
+    "Xu",
+    "Wang"
+   ],
+   [
+    "Wei",
+    "Ni"
+   ],
+   [
+    "Ren Ping",
+    "Liu"
+   ],
+   [
+    "Robin",
+    "Braun"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 55,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.iot.2023.100747": {
+  "sumber": "crossref",
+  "judul": "XG-BoT: An explainable deep graph neural network for botnet detection and forensics",
+  "tahun": 2023,
+  "venue": "Internet of Things",
+  "vol": "22",
+  "no": null,
+  "hal": "100747",
+  "penulis": [
+   [
+    "Wai Weng",
+    "Lo"
+   ],
+   [
+    "Gayan",
+    "Kulatilleke"
+   ],
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 81,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1016/j.comnet.2024.110495": {
+  "sumber": "crossref",
+  "judul": "Applying self-supervised learning to network intrusion detection for network flows with graph neural network",
+  "tahun": 2024,
+  "venue": "Computer Networks",
+  "vol": "248",
+  "no": null,
+  "hal": "110495",
+  "penulis": [
+   [
+    "Renjie",
+    "Xu"
+   ],
+   [
+    "Guangwei",
+    "Wu"
+   ],
+   [
+    "Weiping",
+    "Wang"
+   ],
+   [
+    "Xing",
+    "Gao"
+   ],
+   [
+    "An",
+    "He"
+   ],
+   [
+    "Zhengpeng",
+    "Zhang"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 122,
+  "penerbit": "Elsevier BV"
+ },
+ "10.3390/app14166932": {
+  "sumber": "crossref",
+  "judul": "FN-GNN: A Novel Graph Embedding Approach for Enhancing Graph Neural Networks in Network Intrusion Detection Systems",
+  "tahun": 2024,
+  "venue": "Applied Sciences",
+  "vol": "14",
+  "no": "16",
+  "hal": "6932",
+  "penulis": [
+   [
+    "Dinh-Hau",
+    "Tran"
+   ],
+   [
+    "Minho",
+    "Park"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 77,
+  "penerbit": "MDPI AG"
+ },
+ "10.1016/j.cose.2024.104132": {
+  "sumber": "crossref",
+  "judul": "Edge-featured multi-hop attention graph neural network for intrusion detection system",
+  "tahun": 2025,
+  "venue": "Computers & Security",
+  "vol": "148",
+  "no": null,
+  "hal": "104132",
+  "penulis": [
+   [
+    "Ping",
+    "Deng"
+   ],
+   [
+    "Yong",
+    "Huang"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 47,
+  "penerbit": "Elsevier BV"
+ },
+ "10.1109/tifs.2025.3530702": {
+  "sumber": "crossref",
+  "judul": "$\\mathsf{TCG}\\text{-}\\mathsf{IDS}$ : Robust Network Intrusion Detection via Temporal Contrastive Graph Learning",
+  "tahun": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "vol": "20",
+  "no": null,
+  "hal": "1475-1486",
+  "penulis": [
+   [
+    "Cong",
+    "Wu"
+   ],
+   [
+    "Jianfei",
+    "Sun"
+   ],
+   [
+    "Jing",
+    "Chen"
+   ],
+   [
+    "Mamoun",
+    "Alazab"
+   ],
+   [
+    "Yang",
+    "Liu"
+   ],
+   [
+    "Yang",
+    "Xiang"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 90,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.48550/arXiv.2606.17109": {
+  "sumber": "datacite",
+  "judul": "Timestamp-Aware Spatio-Temporal Graph Contrastive Learning for Network Intrusion Detection",
+  "tahun": 2026,
+  "venue": "arXiv preprint",
+  "vol": null,
+  "no": null,
+  "hal": null,
+  "penulis": [
+   [
+    "Jianli",
+    "Dai"
+   ],
+   [
+    "Guangwei",
+    "Wu"
+   ],
+   [
+    "Jiacheng",
+    "Li"
+   ],
+   [
+    "Weiping",
+    "Wang"
+   ],
+   [
+    "An",
+    "He"
+   ],
+   [
+    "Xinjun",
+    "Xiao"
+   ]
+  ],
+  "tipe": "preprint",
+  "sitasi": null,
+  "penerbit": "arXiv"
+ },
+ "10.48550/arXiv.2611.04660": {
+  "sumber": "datacite",
+  "judul": "Leakage-free evaluation of residual graph convolutional networks for network intrusion detection",
+  "tahun": 2026,
+  "venue": "arXiv preprint",
+  "vol": null,
+  "no": null,
+  "hal": null,
+  "penulis": [
+   [
+    "Zahid",
+    "Iqbal"
+   ]
+  ],
+  "tipe": "preprint",
+  "sitasi": null,
+  "penerbit": "arXiv"
+ },
+ "10.1016/j.inffus.2021.11.011": {
+  "sumber": "crossref",
+  "judul": "Tabular data: Deep learning is not all you need",
+  "tahun": 2022,
+  "venue": "Information Fusion",
+  "vol": "81",
+  "no": null,
+  "hal": "84-90",
+  "penulis": [
+   [
+    "Ravid",
+    "Shwartz-Ziv"
+   ],
+   [
+    "Amitai",
+    "Armon"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 2366,
+  "penerbit": "Elsevier BV"
+ },
+ "10.52202/068431-0037": {
+  "sumber": "crossref",
+  "judul": "Why Do Tree-Based Models Still Outperform Deep Learning on Typical Tabular Data?",
+  "tahun": 2022,
+  "venue": "Advances in Neural Information Processing Systems 35",
+  "vol": null,
+  "no": null,
+  "hal": "507-520",
+  "penulis": [
+   [
+    "Leo",
+    "Grinsztajn"
+   ],
+   [
+    "Edouard",
+    "Oyallon"
+   ],
+   [
+    "Gael",
+    "Varoquaux"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 1415,
+  "penerbit": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)"
+ },
+ "10.1002/widm.1484": {
+  "sumber": "crossref",
+  "judul": "Hyperparameter optimization: Foundations, algorithms, best practices, and open challenges",
+  "tahun": 2023,
+  "venue": "WIREs Data Mining and Knowledge Discovery",
+  "vol": "13",
+  "no": "2",
+  "hal": "e1484",
+  "penulis": [
+   [
+    "Bernd",
+    "Bischl"
+   ],
+   [
+    "Martin",
+    "Binder"
+   ],
+   [
+    "Michel",
+    "Lang"
+   ],
+   [
+    "Tobias",
+    "Pielok"
+   ],
+   [
+    "Jakob",
+    "Richter"
+   ],
+   [
+    "Stefan",
+    "Coors"
+   ],
+   [
+    "Janek",
+    "Thomas"
+   ],
+   [
+    "Theresa",
+    "Ullmann"
+   ],
+   [
+    "Marc",
+    "Becker"
+   ],
+   [
+    "Anne‐Laure",
+    "Boulesteix"
+   ],
+   [
+    "Difan",
+    "Deng"
+   ],
+   [
+    "Marius",
+    "Lindauer"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 890,
+  "penerbit": "Wiley"
+ },
+ "10.48550/arXiv.2304.11127": {
+  "sumber": "datacite",
+  "judul": "Tree-Structured Parzen Estimator: Understanding Its Algorithm Components and Their Roles for Better Empirical Performance",
+  "tahun": 2023,
+  "venue": "arXiv preprint",
+  "vol": null,
+  "no": null,
+  "hal": null,
+  "penulis": [
+   [
+    "Shuhei",
+    "Watanabe"
+   ]
+  ],
+  "tipe": "preprint",
+  "sitasi": null,
+  "penerbit": "arXiv"
+ },
+ "10.3390/math11173724": {
+  "sumber": "crossref",
+  "judul": "Hyperparameter Optimization for 1D-CNN-Based Network Intrusion Detection Using GA and PSO",
+  "tahun": 2023,
+  "venue": "Mathematics",
+  "vol": "11",
+  "no": "17",
+  "hal": "3724",
+  "penulis": [
+   [
+    "Dusmurod",
+    "Kilichev"
+   ],
+   [
+    "Wooseong",
+    "Kim"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 105,
+  "penerbit": "MDPI AG"
+ },
+ "10.1080/01621459.2023.2197686": {
+  "sumber": "crossref",
+  "judul": "Cross-Validation: What Does It Estimate and How Well Does It Do It?",
+  "tahun": 2023,
+  "venue": "Journal of the American Statistical Association",
+  "vol": "119",
+  "no": "546",
+  "hal": "1434-1445",
+  "penulis": [
+   [
+    "Stephen",
+    "Bates"
+   ],
+   [
+    "Trevor",
+    "Hastie"
+   ],
+   [
+    "Robert",
+    "Tibshirani"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 463,
+  "penerbit": "Informa UK Limited"
+ },
+ "10.1109/access.2024.3368377": {
+  "sumber": "crossref",
+  "judul": "Explainable AI for Intrusion Detection Systems: LIME and SHAP Applicability on Multi-Layer Perceptron",
+  "tahun": 2024,
+  "venue": "IEEE Access",
+  "vol": "12",
+  "no": null,
+  "hal": "30164-30175",
+  "penulis": [
+   [
+    "Diogo",
+    "Gaspar"
+   ],
+   [
+    "Paulo",
+    "Silva"
+   ],
+   [
+    "Catarina",
+    "Silva"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 294,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.1109/access.2024.3365140": {
+  "sumber": "crossref",
+  "judul": "E-XAI: Evaluating Black-Box Explainable AI Frameworks for Network Intrusion Detection",
+  "tahun": 2024,
+  "venue": "IEEE Access",
+  "vol": "12",
+  "no": null,
+  "hal": "23954-23988",
+  "penulis": [
+   [
+    "Osvaldo",
+    "Arreche"
+   ],
+   [
+    "Tanish R.",
+    "Guntur"
+   ],
+   [
+    "Jack W.",
+    "Roberts"
+   ],
+   [
+    "Mustafa",
+    "Abdallah"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 156,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.1109/lnet.2022.3186589": {
+  "sumber": "crossref",
+  "judul": "Robust Network Intrusion Detection Through Explainable Artificial Intelligence (XAI)",
+  "tahun": 2022,
+  "venue": "IEEE Networking Letters",
+  "vol": "4",
+  "no": "3",
+  "hal": "167-171",
+  "penulis": [
+   [
+    "Pieter",
+    "Barnard"
+   ],
+   [
+    "Nicola",
+    "Marchetti"
+   ],
+   [
+    "Luiz A.",
+    "DaSilva"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 157,
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)"
+ },
+ "10.3389/frai.2025.1526221": {
+  "sumber": "crossref",
+  "judul": "A systematic review on the integration of explainable artificial intelligence in intrusion detection systems to enhancing transparency and interpretability in cybersecurity",
+  "tahun": 2025,
+  "venue": "Frontiers in Artificial Intelligence",
+  "vol": "8",
+  "no": null,
+  "hal": "1526221",
+  "penulis": [
+   [
+    "Vincent Zibi",
+    "Mohale"
+   ],
+   [
+    "Ibidun Christiana",
+    "Obagbuwa"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 169,
+  "penerbit": "Frontiers Media SA"
+ },
+ "10.1109/milcis.2015.7348942": {
+  "sumber": "crossref",
+  "judul": "UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)",
+  "tahun": 2015,
+  "venue": "2015 Military Communications and Information Systems Conference (MilCIS)",
+  "vol": null,
+  "no": null,
+  "hal": "1-6",
+  "penulis": [
+   [
+    "Nour",
+    "Moustafa"
+   ],
+   [
+    "Jill",
+    "Slay"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 3767,
+  "penerbit": "IEEE"
+ },
+ "10.1007/s11036-021-01843-0": {
+  "sumber": "crossref",
+  "judul": "Towards a Standard Feature Set for Network Intrusion Detection System Datasets",
+  "tahun": 2021,
+  "venue": "Mobile Networks and Applications",
+  "vol": "27",
+  "no": "1",
+  "hal": "357-370",
+  "penulis": [
+   [
+    "Mohanad",
+    "Sarhan"
+   ],
+   [
+    "Siamak",
+    "Layeghy"
+   ],
+   [
+    "Marius",
+    "Portmann"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 440,
+  "penerbit": "Springer Science and Business Media LLC"
+ },
+ "10.1007/s10462-021-10037-9": {
+  "sumber": "crossref",
+  "judul": "A survey on intrusion detection system: feature selection, model, performance measures, application perspective, challenges, and future research directions",
+  "tahun": 2021,
+  "venue": "Artificial Intelligence Review",
+  "vol": "55",
+  "no": "1",
+  "hal": "453-563",
+  "penulis": [
+   [
+    "Ankit",
+    "Thakkar"
+   ],
+   [
+    "Ritika",
+    "Lohiya"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 326,
+  "penerbit": "Springer Science and Business Media LLC"
+ },
+ "10.1145/3292500.3330701": {
+  "sumber": "crossref",
+  "judul": "Optuna",
+  "tahun": 2019,
+  "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+  "vol": null,
+  "no": null,
+  "hal": "2623-2631",
+  "penulis": [
+   [
+    "Takuya",
+    "Akiba"
+   ],
+   [
+    "Shotaro",
+    "Sano"
+   ],
+   [
+    "Toshihiko",
+    "Yanase"
+   ],
+   [
+    "Takeru",
+    "Ohta"
+   ],
+   [
+    "Masanori",
+    "Koyama"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 9456,
+  "penerbit": "ACM"
+ },
+ "10.1145/2939672.2939785": {
+  "sumber": "crossref",
+  "judul": "XGBoost",
+  "tahun": 2016,
+  "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "vol": null,
+  "no": null,
+  "hal": "785-794",
+  "penulis": [
+   [
+    "Tianqi",
+    "Chen"
+   ],
+   [
+    "Carlos",
+    "Guestrin"
+   ]
+  ],
+  "tipe": "proceedings-article",
+  "sitasi": 53480,
+  "penerbit": "ACM"
+ },
+ "10.1038/s42256-019-0138-9": {
+  "sumber": "crossref",
+  "judul": "From local explanations to global understanding with explainable AI for trees",
+  "tahun": 2020,
+  "venue": "Nature Machine Intelligence",
+  "vol": "2",
+  "no": "1",
+  "hal": "56-67",
+  "penulis": [
+   [
+    "Scott M.",
+    "Lundberg"
+   ],
+   [
+    "Gabriel",
+    "Erion"
+   ],
+   [
+    "Hugh",
+    "Chen"
+   ],
+   [
+    "Alex",
+    "DeGrave"
+   ],
+   [
+    "Jordan M.",
+    "Prutkin"
+   ],
+   [
+    "Bala",
+    "Nair"
+   ],
+   [
+    "Ronit",
+    "Katz"
+   ],
+   [
+    "Jonathan",
+    "Himmelfarb"
+   ],
+   [
+    "Nisha",
+    "Bansal"
+   ],
+   [
+    "Su-In",
+    "Lee"
+   ]
+  ],
+  "tipe": "journal-article",
+  "sitasi": 11340,
+  "penerbit": "Springer Science and Business Media LLC"
+ }
+}

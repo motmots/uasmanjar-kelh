@@ -1,0 +1,56 @@
+kolom,kelompok,peran,tipe,deskripsi
+FLOW_START_MILLISECONDS,Identitas dan waktu,dibuang,int64,Flow start timestamp in milliseconds
+FLOW_END_MILLISECONDS,Identitas dan waktu,dibuang,int64,Flow end timestamp in milliseconds
+IPV4_SRC_ADDR,Identitas dan waktu,dibuang,category,IPv4 source address
+L4_SRC_PORT,Identitas dan waktu,dibuang,int32,IPv4 source port number
+IPV4_DST_ADDR,Identitas dan waktu,dibuang,category,IPv4 destination address
+DNS_QUERY_ID,Identitas dan waktu,dibuang,int32,DNS query transaction Id
+L4_DST_PORT,Port dan protokol,fitur,int32,IPv4 destination port number
+PROTOCOL,Port dan protokol,fitur,int16,IP protocol identifier byte
+L7_PROTO,Port dan protokol,fitur,float64,Layer 7 protocol (numeric)
+IN_BYTES,Volume,fitur,int32,Incoming number of bytes
+IN_PKTS,Volume,fitur,int16,Incoming number of packets
+OUT_BYTES,Volume,fitur,int32,Outgoing number of bytes
+OUT_PKTS,Volume,fitur,int16,Outgoing number of packets
+RETRANSMITTED_IN_BYTES,Volume,fitur,int32,Number of retransmitted TCP flow bytes (src->dst)
+RETRANSMITTED_IN_PKTS,Volume,fitur,int16,Number of retransmitted TCP flow packets (src->dst)
+RETRANSMITTED_OUT_BYTES,Volume,fitur,int32,Number of retransmitted TCP flow bytes (dst->src)
+RETRANSMITTED_OUT_PKTS,Volume,fitur,int16,Number of retransmitted TCP flow packets (dst->src)
+FLOW_DURATION_MILLISECONDS,Durasi dan laju,fitur,int32,Flow duration in milliseconds
+DURATION_IN,Durasi dan laju,fitur,int32,Client to Server stream duration (msec)
+DURATION_OUT,Durasi dan laju,fitur,int32,Client to Server stream duration (msec)
+SRC_TO_DST_SECOND_BYTES,Durasi dan laju,fitur,float64,Src to dst Bytes/sec
+DST_TO_SRC_SECOND_BYTES,Durasi dan laju,fitur,float64,Dst to src Bytes/sec
+SRC_TO_DST_AVG_THROUGHPUT,Durasi dan laju,fitur,int32,Src to dst average thpt (bps)
+DST_TO_SRC_AVG_THROUGHPUT,Durasi dan laju,fitur,int32,Dst to src average thpt (bps)
+TCP_FLAGS,TCP,fitur,int8,Cumulative of all TCP flags
+CLIENT_TCP_FLAGS,TCP,fitur,int8,Cumulative of all client TCP flags
+SERVER_TCP_FLAGS,TCP,fitur,int8,Cumulative of all server TCP flags
+TCP_WIN_MAX_IN,TCP,fitur,int32,Max TCP Window (src->dst)
+TCP_WIN_MAX_OUT,TCP,fitur,int32,Max TCP Window (dst->src)
+MIN_TTL,TTL dan ukuran paket,fitur,int16,Min flow TTL
+MAX_TTL,TTL dan ukuran paket,fitur,int16,Max flow TTL
+LONGEST_FLOW_PKT,TTL dan ukuran paket,fitur,int16,Longest packet (bytes) of the flow
+SHORTEST_FLOW_PKT,TTL dan ukuran paket,fitur,int16,Shortest packet (bytes) of the flow
+MIN_IP_PKT_LEN,TTL dan ukuran paket,fitur,int16,Len of the smallest flow IP packet observed
+MAX_IP_PKT_LEN,TTL dan ukuran paket,fitur,int16,Len of the largest flow IP packet observed
+NUM_PKTS_UP_TO_128_BYTES,TTL dan ukuran paket,fitur,int16,Packets whose IP size <= 128
+NUM_PKTS_128_TO_256_BYTES,TTL dan ukuran paket,fitur,int16,Packets whose IP size > 128 and <= 256
+NUM_PKTS_256_TO_512_BYTES,TTL dan ukuran paket,fitur,int16,Packets whose IP size > 256 and <= 512
+NUM_PKTS_512_TO_1024_BYTES,TTL dan ukuran paket,fitur,int16,Packets whose IP size > 512 and <= 1024
+NUM_PKTS_1024_TO_1514_BYTES,TTL dan ukuran paket,fitur,int16,Packets whose IP size >1024 and <= 1514
+ICMP_TYPE,"ICMP, DNS, FTP",fitur,int32,ICMP Type * 256 + ICMP code
+ICMP_IPV4_TYPE,"ICMP, DNS, FTP",fitur,int16,ICMP Type
+DNS_QUERY_TYPE,"ICMP, DNS, FTP",fitur,int32,"DNS query type (e.g. 1=A, 2=NS..)"
+DNS_TTL_ANSWER,"ICMP, DNS, FTP",fitur,int64,TTL of the first A record (if any)
+FTP_COMMAND_RET_CODE,"ICMP, DNS, FTP",fitur,int16,FTP client command return code
+SRC_TO_DST_IAT_MIN,IAT (baru di v3),fitur,int32,Minimum inter-packet arrival time (src->dst)
+SRC_TO_DST_IAT_MAX,IAT (baru di v3),fitur,int32,Maximum inter-packet arrival time (src->dst)
+SRC_TO_DST_IAT_AVG,IAT (baru di v3),fitur,int16,Average inter-packet arrival time (src->dst)
+SRC_TO_DST_IAT_STDDEV,IAT (baru di v3),fitur,int16,Standard deviation inter-packet arrival time (src->dst)
+DST_TO_SRC_IAT_MIN,IAT (baru di v3),fitur,int16,Minimum inter-packet arrival time (dst->src)
+DST_TO_SRC_IAT_MAX,IAT (baru di v3),fitur,int32,Maximum inter-packet arrival time (dst->src)
+DST_TO_SRC_IAT_AVG,IAT (baru di v3),fitur,int16,Average inter-packet arrival time (dst->src)
+DST_TO_SRC_IAT_STDDEV,IAT (baru di v3),fitur,int16,Standard deviation inter-packet arrival time (dst->src)
+Label,Target,target,int8,"0 = Benign, 1 = serangan"
+Attack,Target,target,category,Jenis trafik: Benign atau salah satu dari 9 serangan
