@@ -1,0 +1,6 @@
+model,jumlah_salah,salah_di_baris_ambigu,salah_selain_Benign,salah_selain_Benign_di_baris_ambigu,persen_salah_dari_ambigu,kesalahan_minimal_data_uji,persen_ambigu_yang_ditebak_salah
+Random Forest,4291,279,4246,279,6.501980890235377,33,83.78378378378379
+Extra Trees,4086,272,4059,272,6.656877141458639,33,81.68168168168168
+XGBoost,4547,260,4507,260,5.718055861007257,33,78.07807807807808
+CNN-LSTM,4493,225,4450,225,5.0077898953928335,33,67.56756756756756
+Autoencoder + XGBoost,4254,231,4219,231,5.430183356840621,33,69.36936936936937

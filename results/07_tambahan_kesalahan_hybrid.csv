@@ -1,0 +1,13 @@
+hybrid,sebenarnya,ditebak,jumlah_di_hybrid,jumlah_di_pembanding,tambahan_kesalahan
+Autoencoder + XGBoost,Fuzzers,Exploits,264,224,40
+Autoencoder + XGBoost,Reconnaissance,Exploits,305,272,33
+Autoencoder + XGBoost,Generic,Exploits,234,209,25
+Autoencoder + XGBoost,DoS,Fuzzers,201,181,20
+Autoencoder + XGBoost,Backdoor,Fuzzers,240,220,20
+Autoencoder + XGBoost,Shellcode,Exploits,47,30,17
+CNN-LSTM,Exploits,Analysis,107,0,107
+CNN-LSTM,Exploits,Reconnaissance,210,153,57
+CNN-LSTM,DoS,Exploits,426,370,56
+CNN-LSTM,Fuzzers,Analysis,49,0,49
+CNN-LSTM,Generic,Exploits,310,271,39
+CNN-LSTM,Reconnaissance,Analysis,32,0,32

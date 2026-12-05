@@ -1,0 +1,15 @@
+pasangan,Random Forest,Extra Trees,XGBoost,CNN-LSTM,Autoencoder + XGBoost,muncul_di_berapa_model
+Exploits → Fuzzers,734.0,725.0,737.0,912.0,858.0,5
+Reconnaissance → Fuzzers,385.0,384.0,368.0,438.0,437.0,5
+DoS → Exploits,260.0,303.0,196.0,426.0,382.0,5
+Backdoor → Fuzzers,192.0,200.0,,250.0,240.0,4
+Reconnaissance → Exploits,163.0,278.0,,270.0,305.0,4
+Exploits → Reconnaissance,257.0,214.0,340.0,,,3
+Backdoor → Exploits,177.0,197.0,,216.0,,3
+Exploits → DoS,164.0,,302.0,,,2
+DoS → Fuzzers,,,,215.0,201.0,2
+Fuzzers → Exploits,,374.0,,,264.0,2
+Generic → Exploits,,,,310.0,234.0,2
+Exploits → Analysis,,,163.0,,,1
+Exploits → Generic,,,174.0,,,1
+Fuzzers → Backdoor,,,206.0,,,1

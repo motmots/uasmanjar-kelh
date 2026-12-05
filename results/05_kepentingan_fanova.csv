@@ -1,0 +1,25 @@
+model,dari_percobaan,hyperparameter,kepentingan
+Random Forest,TPE,min_samples_leaf,0.9301266829068265
+Random Forest,TPE,class_weight,0.05244456902801509
+Random Forest,TPE,n_estimators,0.012767706139883624
+Random Forest,TPE,max_features,0.004661041925274852
+Random Forest,GridSearch,min_samples_leaf,0.6520594770025042
+Random Forest,GridSearch,max_features,0.238493916824653
+Random Forest,GridSearch,class_weight,0.10108163558150864
+Random Forest,GridSearch,n_estimators,0.008364970591334129
+Extra Trees,TPE,min_samples_leaf,0.8605326932377493
+Extra Trees,TPE,max_features,0.07973749539881342
+Extra Trees,TPE,class_weight,0.038431132221513925
+Extra Trees,TPE,n_estimators,0.02129867914192345
+Extra Trees,GridSearch,max_features,0.5270830070797005
+Extra Trees,GridSearch,min_samples_leaf,0.34780629386882284
+Extra Trees,GridSearch,class_weight,0.10724045524775846
+Extra Trees,GridSearch,n_estimators,0.017870243803718114
+XGBoost,TPE,max_depth,0.5002956806612617
+XGBoost,TPE,class_weight,0.24154801574257076
+XGBoost,TPE,n_estimators,0.16688713093028312
+XGBoost,TPE,learning_rate,0.0912691726658843
+XGBoost,GridSearch,max_depth,0.7014055071015979
+XGBoost,GridSearch,learning_rate,0.1084688450290993
+XGBoost,GridSearch,n_estimators,0.09770914343138441
+XGBoost,GridSearch,class_weight,0.09241650443791846

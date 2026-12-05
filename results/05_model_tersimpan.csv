@@ -1,0 +1,7 @@
+berkas,params,macro_F1_tercatat,macro_F1_model_disimpan,selisih,ukuran_MB
+01_random_forest_gridsearch.joblib,"{""n_estimators"": 100, ""max_features"": 0.5, ""min_samples_leaf"": 2, ""class_weight"": ""balanced""}",0.6377417511911261,0.6377417511911261,0.0,67.6
+02_random_forest_tpe.joblib,"{""n_estimators"": 200, ""max_features"": 0.7123973889351491, ""min_samples_leaf"": 2, ""class_weight"": ""balanced""}",0.6369785050208966,0.6369785050208966,0.0,132.7
+03_extra_trees_gridsearch.joblib,"{""n_estimators"": 300, ""max_features"": 0.5, ""min_samples_leaf"": 2, ""class_weight"": ""tanpa""}",0.6304153564144175,0.6304153564144175,0.0,215.7
+04_extra_trees_tpe.joblib,"{""n_estimators"": 250, ""max_features"": 0.37857951853507216, ""min_samples_leaf"": 2, ""class_weight"": ""tanpa""}",0.6335840998100497,0.6335840998100497,0.0,181.2
+05_xgboost_gridsearch.joblib,"{""n_estimators"": 300, ""learning_rate"": 0.1, ""max_depth"": 10, ""class_weight"": ""balanced""}",0.6315601764634935,0.6315601764634935,0.0,11.8
+06_xgboost_tpe.joblib,"{""n_estimators"": 125, ""learning_rate"": 0.1100468610954597, ""max_depth"": 14, ""class_weight"": ""balanced""}",0.6375262259423798,0.6375262259423798,0.0,13.7

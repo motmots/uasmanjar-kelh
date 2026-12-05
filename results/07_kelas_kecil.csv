@@ -1,0 +1,16 @@
+model,kelas,jumlah_baris,benar,salah,salah_di_baris_ambigu,kelas_lain_yang_ditebak_sebagai_ini,salah_ditebak_sebagai
+Random Forest,Worms,22,19,3,0,5,"Exploits 2, Shellcode 1"
+Random Forest,Analysis,184,110,74,0,224,"Exploits 61, Reconnaissance 6, DoS 5, Backdoor 1, Fuzzers 1"
+Random Forest,Shellcode,347,252,95,0,124,"Fuzzers 39, Exploits 21, Reconnaissance 14, Generic 12, DoS 7, Backdoor 2"
+Extra Trees,Worms,22,16,6,0,1,"Exploits 5, Shellcode 1"
+Extra Trees,Analysis,184,60,124,0,113,"Exploits 107, Fuzzers 8, Reconnaissance 5, DoS 4"
+Extra Trees,Shellcode,347,240,107,0,75,"Fuzzers 41, Exploits 32, Generic 17, Reconnaissance 13, DoS 4"
+XGBoost,Worms,22,18,4,0,4,"Exploits 2, Shellcode 1, Backdoor 1"
+XGBoost,Analysis,184,136,48,0,297,"Exploits 31, DoS 8, Reconnaissance 4, Fuzzers 4, Backdoor 1"
+XGBoost,Shellcode,347,260,87,0,174,"Fuzzers 38, Generic 12, Reconnaissance 12, DoS 11, Exploits 10, Backdoor 4"
+CNN-LSTM,Worms,22,13,9,0,3,Exploits 9
+CNN-LSTM,Analysis,184,91,93,0,212,"Exploits 92, Generic 1"
+CNN-LSTM,Shellcode,347,214,133,0,77,"Fuzzers 49, Exploits 47, Reconnaissance 25, Generic 12"
+Autoencoder + XGBoost,Worms,22,12,10,0,5,"Exploits 9, Shellcode 1"
+Autoencoder + XGBoost,Analysis,184,56,128,0,123,"Exploits 127, Reconnaissance 1"
+Autoencoder + XGBoost,Shellcode,347,216,131,0,61,"Fuzzers 50, Exploits 47, Reconnaissance 25, Generic 6, DoS 2, Backdoor 1"

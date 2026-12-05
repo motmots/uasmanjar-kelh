@@ -1,0 +1,8 @@
+salah_di,jumlah_baris,di_baris_ambigu,persen_ambigu
+Random Forest + Extra Trees + XGBoost,3244,221,6.812577065351418
+XGBoost,706,8,1.13314447592068
+Random Forest + XGBoost,495,29,5.858585858585859
+Random Forest + Extra Trees,383,25,6.527415143603133
+Extra Trees,357,24,6.722689075630252
+Random Forest,169,4,2.366863905325444
+Extra Trees + XGBoost,102,2,1.9607843137254901

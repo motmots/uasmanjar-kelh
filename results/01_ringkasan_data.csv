@@ -1,0 +1,19 @@
+item,nilai
+jumlah_baris,2365424
+jumlah_kolom,55
+jumlah_fitur_model,47
+kolom_dibuang,"IPV4_SRC_ADDR, IPV4_DST_ADDR, L4_SRC_PORT, FLOW_START_MILLISECONDS, FLOW_END_MILLISECONDS, DNS_QUERY_ID"
+sel_kosong,63425
+sel_tak_hingga,181561
+baris_duplikat_fitur_dan_label,960324
+persen_duplikat,40.6
+baris_setelah_hapus_duplikat,1405100
+baris_ambigu_data_asli,30907
+persen_ambigu_data_asli,1.31
+baris_ambigu_setelah_hapus_duplikat,2374
+persen_ambigu_setelah_hapus_duplikat,0.17
+batas_atas_akurasi_data_asli_persen,99.77
+batas_atas_akurasi_setelah_hapus_duplikat_persen,99.9
+rasio_Benign_banding_Worms,14163
+waktu_mulai_rekaman_utc,2015-01-22 11:49:36.907000
+waktu_akhir_rekaman_utc,2015-02-18 12:29:25.011000
