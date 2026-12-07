@@ -1,0 +1,12 @@
+numpy==2.2.6
+pandas==3.0.3
+pyarrow==24.0.0
+scikit-learn==1.8.0
+scipy==1.17.1
+xgboost==3.0.0
+joblib==1.5.3
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx

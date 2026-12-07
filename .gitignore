@@ -16,3 +16,6 @@ models/tahap5/01_random_forest_gridsearch.joblib
 models/tahap5/02_random_forest_tpe.joblib
 models/tahap5/03_extra_trees_gridsearch.joblib
 models/tahap5/04_extra_trees_tpe.joblib
+
+.venv/
+node_modules/
